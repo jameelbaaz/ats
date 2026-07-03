@@ -1,0 +1,165 @@
+@import 'tailwindcss';
+
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+[x-cloak] { display: none !important; }
+
+.blue-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #3b82f6 #dbeafe;
+}
+
+.blue-scrollbar::-webkit-scrollbar {
+    width: 10px;
+}
+
+.blue-scrollbar::-webkit-scrollbar-track {
+    background: #dbeafe;
+    border-radius: 9999px;
+}
+
+.blue-scrollbar::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 9999px;
+    border: 2px solid #dbeafe;
+}
+
+.blue-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+.application-submit:disabled {
+    background-color: #9ca3af !important;
+    cursor: not-allowed !important;
+    opacity: 0.7;
+}
+
+
+/* Datatable */
+  #dashboard-table_wrapper .dt-toolbar {
+            margin-bottom: 0.75rem;
+            clear: both;
+        }
+
+        #dashboard-table_wrapper .dt-toolbar .dt-buttons {
+            float: none;
+            display: inline-flex;
+            gap: 0.5rem;
+        }
+
+        #dashboard-table_wrapper .dt-controls {
+            clear: both;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        #dashboard-table_wrapper .dt-controls .dataTables_length,
+        #dashboard-table_wrapper .dt-controls .dataTables_filter {
+            float: none;
+            margin: 0;
+        }
+
+        #dashboard-table_wrapper .dt-controls .dataTables_filter {
+            margin-left: auto;
+        }
+
+        @media (max-width: 640px) {
+            #dashboard-table_wrapper .dt-controls {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.75rem;
+            }
+
+            #dashboard-table_wrapper .dt-controls .dataTables_length,
+            #dashboard-table_wrapper .dt-controls .dataTables_filter {
+                width: 100%;
+                margin-left: 0;
+                text-align: left;
+            }
+
+            #dashboard-table_wrapper .dt-controls .dataTables_filter input {
+                width: 100%;
+                margin-left: 0;
+                box-sizing: border-box;
+            }
+        }
+
+        .dt-action-wrap {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dt-action-btn {
+            border: 0;
+            background: transparent;
+            padding: 0.25rem 0.5rem;
+            cursor: pointer;
+        }
+
+        .dt-action-menu {
+            position: absolute;
+            right: 0;
+            top: 100%;
+            min-width: 160px;
+            background: #fff;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+            z-index: 30;
+            overflow: hidden;
+        }
+
+        .dt-action-menu.hidden {
+            display: none;
+        }
+
+        .dt-action-link,
+        .dt-action-delete {
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 0.6rem 0.75rem;
+            font-size: 0.875rem;
+            color: #111827;
+            background: #fff;
+            border: 0;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .dt-action-link:hover,
+        .dt-action-delete:hover {
+            background: #f3f4f6;
+        }
+
+        .dt-action-delete {
+            color: #b91c1c;
+        }
+
+        .dt-action-disabled {
+            color: #9ca3af;
+            cursor: default;
+            pointer-events: none;
+        }
+
+        /* .dt-toolbar {
+            margin: 10px 0;
+        } */
+
+        div.dt-buttons {
+            display: block;
+            margin: 30px 0;
+        }
+
